@@ -4475,7 +4475,136 @@ decisions = {
 			d_tegucigalpa = { de_jure_liege = k_lenca }
 		}
 	}
+	
+	form_hispaniola = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		
+		potential = {
+			form_kingdom_potential = yes
+			k_hispaniola = {
+				is_titular = yes
+				has_holder = no
+			}
+			OR = {		###Must be one of the following cultures
+				culture = haitian
+				culture = dominicano
+				}
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+				prestige = 750
+				wealth = 200
+				
+			custom_tooltip = {
+				text = all_relevant_titles_must_be_owned_or_owned_by_vassals_tt
+			}
+			completely_controls = d_haiti
+			completely_controls = d_artibonite
+			completely_controls = d_tortuga
+			completely_controls = d_dominica
+			completely_controls = d_el_cibao
+			completely_controls = d_enriquillo
+		}
+		effect = {
+			k_hispaniola = { gain_title_effect = yes }
+			d_haiti = { de_jure_liege = k_hispaniola }
+			d_artibonite = { de_jure_liege = k_hispaniola }
+			d_tortuga = { de_jure_liege = k_hispaniola }
+			d_dominica = { de_jure_liege = k_hispaniola }
+			d_el_cibao = { de_jure_liege = k_hispaniola }
+			d_enriquillo = { de_jure_liege = k_hispaniola }
+			k_haiti = {
+					destroy_landed_title = THIS
+				}
+			k_dominica = {
+					destroy_landed_title = THIS
+				}
+		}
+		ai_will_do = {
+				factor = 1
+			}
+	}
+	form_chumash = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		
+		potential = {
+			form_kingdom_potential = yes
+			k_chumash = {
+				is_titular = yes
+				has_holder = no
+			}
+			OR = {		###Must be one of the following cultures
+				culture = chumash
+				}
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+				prestige = 1000
+				wealth = 200
+				
+			custom_tooltip = {
+				text = all_relevant_titles_must_be_owned_or_owned_by_vassals_tt
+			}
+			completely_controls = d_equinox_isles
+			completely_controls = d_los_padres
+			completely_controls = d_los_angeles
 
+		}
+		effect = {
+			k_chumash = { gain_title_effect = yes }
+			d_equinox_isles = { de_jure_liege = k_chumash }
+			d_los_padres = { de_jure_liege = k_chumash }
+			d_los_angeles = { de_jure_liege = k_chumash }
+		}
+		ai_will_do = {
+				factor = 1
+			}
+	}
+	form_chinook = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		
+		potential = {
+			form_kingdom_potential = yes
+			k_chinook = {
+				is_titular = yes
+				has_holder = no
+			}
+			OR = {		###Must be one of the following cultures
+				culture = chinook
+				}
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+				prestige = 1000
+				wealth = 200
+				
+
+			completely_controls = d_yamhill
+			completely_controls = d_clarke
+			completely_controls = d_columbia_river
+			completely_controls = d_portlandia
+
+		}
+		effect = {
+			k_chinook = { gain_title_effect = yes }
+			d_yamhill = { de_jure_liege = k_chinook }
+			d_clarke = { de_jure_liege = k_chinook }
+			d_columbia_river = { de_jure_liege = k_chinook }
+			d_portlandia = { de_jure_liege = k_chinook }
+		}
+		ai_will_do = {
+				factor = 1
+			}
+	}	
 	##HOFs
 	form_madonnite_hof = {
 		is_high_prio = yes
