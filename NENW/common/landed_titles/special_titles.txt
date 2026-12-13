@@ -64,6 +64,7 @@ e_canada = {
 	intianoi = "Kanadás"
 	kanadoi = "Kanadás"
 	minoan = "Kanadás"
+	yidish_QC = "Kanade"					 
 }
 e_ny_asian = {
 	color={ 20 75 85 }
@@ -811,7 +812,7 @@ e_haudenosaunee = {
 	cayuga = "Hodinohso´:nih"
 	mohawk = "Rotinonhsión:ni"
 	oneida = "Lotinuhsyu·ni'"
-	onandaga = "Ganuhcyu´·nih"
+	#onandaga = "Ganuhcyu´·nih"
 	seneca = "Hodínöhšö:ni:h"
 	
 	allow = {
@@ -1254,6 +1255,110 @@ e_holy_north_america = {
 	cajun = "Saint Empire Nord-Américain"
 	
 	short_name = yes
+}
+
+e_new_france = {
+	color = { 0 34 145 }
+	color2 = { 220 220 220 }
+	
+	capital = 1199 # Cap Diamant / Quebec City
+	
+	quebecois = "Nouvelle-France"
+	nordien = "Nouvelle-France"
+	montrealais = "Nouvelle-France"
+	ontarois = "Nouvelle-France"
+	caillouvian = "Nouvelle-France"
+	aroostois = "Nouvelle-France"
+	acadian = "Nouvelle-France"
+	rivierois = "Nouvelle-France"
+	brayonne = "Nouvelle-France"
+	darijois = "Nouvelle-France"
+	bucherons = "Nouvelle-France"
+	haitian = "Nouvo Frans"
+	antillais = "Nouvelle-France"
+	kreyol = "Nouvel-France"
+	cajun = "Nouvelle-France"
+	illinoisais = "Nouvelle-France"
+	
+	allow = { 
+		conditional_tooltip = {
+			trigger = {
+				e_new_france = {
+					is_titular = yes
+				}
+			}
+			e_new_france = {
+				is_titular = no
+			}
+		}
+	}
+}
+
+e_aztec = {
+	color = { 255 127 0 }
+	color2 = { 220 220 220 }
+	
+	capital = 3067 # c_mexico
+	
+	short_name = yes
+	
+	nahuatl = "Excan Tlahtoloyan"
+	pipil = "Excan Tlahtoloyan"
+	
+	allow = { 
+		conditional_tooltip = {
+			trigger = {
+				e_aztec = {
+					is_titular = yes
+				}
+			}
+			e_aztec = {
+				is_titular = no
+			}
+		}
+	}
+}
+
+k_cuzcatlan = {
+	color = { 165 24 95 }
+	color2 = { 220 220 220 }
+	
+	capital = 3148 #San Salvador
+	
+	allow = { 
+		conditional_tooltip = {
+			trigger = {
+				k_cuzcatlan = {
+					is_titular = yes
+				}
+			}
+			k_cuzcatlan = {
+				is_titular = no
+			}
+		}
+	}
+}
+
+k_lenca = {
+	color = { 63 63 127 }
+	color2 = { 220 220 220 }
+	
+	capital = 3161 #Tegucigalpa
+	
+	short_name = yes
+		
+	allow = { 
+		conditional_tooltip = {
+			trigger = {
+				k_lenca = {
+					is_titular = yes
+				}
+			}
+			k_lenca = {
+				is_titular = no
+			}
+		}
+	}
 }
 
 # NEOW LEFTOVERS

@@ -1168,6 +1168,8 @@ decisions = {
 				culture = keystoner
 				culture = yitzer
 				culture = pennsilfaanisch
+				culture = pennsilvana
+				culture = pennsilvanskiy				
 			}
 			e_pennsylvania = {
 				is_titular = yes
@@ -4263,7 +4265,346 @@ decisions = {
 			}
 		}
 	}
+	form_new_france = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		icon = GFX_form_new_france
+		
+		potential = {
+			form_empire_potential = yes
+			e_new_france = {
+				is_titular = yes
+				has_holder = no
+			}
+			culture = caillouvian
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+			custom_tooltip = {
+				text = all_relevant_titles_must_be_owned_or_owned_by_vassals_tt
+			}
+			completely_controls = e_maratimes
+			completely_controls = e_quebec
+			completely_controls = e_ontario
+			completely_controls = e_north_mississippi
+			completely_controls = e_south_mississippi
+			completely_controls = e_michigan
+			completely_controls = e_the_heartland
+			completely_controls = e_oklahoma
+			completely_controls = e_steel_belt
+			completely_controls = k_manitoba
+			completely_controls = k_big_sky
+			completely_controls = k_lakotah
+			completely_controls = k_wyoming
+			completely_controls = k_platte
+			completely_controls = k_kansas
+			completely_controls = k_frontrange
+			completely_controls = k_buffalo
+			completely_controls = k_adirondack
+			completely_controls = d_niagara
+		}
+		effect = {
+			hidden_tooltip = {
+				e_maratimes = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				e_quebec = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				e_ontario = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				e_north_mississippi = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				e_south_mississippi = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				e_michigan = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				e_the_heartland = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				e_oklahoma = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				e_steel_belt = {
+					any_direct_de_jure_vassal_title = {
+						de_jure_liege = e_new_france
+					}
+				}
+				k_manitoba = { de_jure_liege = e_new_france }
+				k_big_sky = { de_jure_liege = e_new_france }
+				k_lakotah = { de_jure_liege = e_new_france }
+				k_wyoming = { de_jure_liege = e_new_france }
+				k_platte = { de_jure_liege = e_new_france }
+				k_kansas = { de_jure_liege = e_new_france }
+				k_frontrange = { de_jure_liege = e_new_france }
+				k_adirondack = { de_jure_liege = e_new_france }
+				k_buffalo = { de_jure_liege = e_new_france }
+				d_niagara = { de_jure_liege = k_buffalo }
+			}
+			e_new_france = { gain_empire_effect = yes }
+		}
+	}
+	
+	form_aztec = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		icon = GFX_form_aztec
+		
+		potential = {
+			form_empire_potential = yes
+			e_aztec = {
+				is_titular = yes
+				has_holder = no
+			}
+			culture = nahuatl
+			prisoner = no
+			has_regent = no
+			NOT = {
+				religion_group = christian
+			}
+		}
+		allow = {
+			custom_tooltip = {
+				text = all_relevant_titles_must_be_owned_or_owned_by_vassals_tt
+			}
+			completely_controls = k_mixteca
+			completely_controls = k_veracruz
+			completely_controls = k_guerrero
+			completely_controls = k_puebla
+			completely_controls = k_hidalgo
+			completely_controls = k_mexico
+			completely_controls = k_morelos
+			completely_controls = k_tlaxcala
+			completely_controls = d_papaloapan_OAX
+			completely_controls = d_oaxaca
+		}
+		effect = {
+			e_aztec = { gain_empire_effect = yes }
+			hidden_tooltip = {
+				k_mixteca = { de_jure_liege = e_aztec }
+				k_veracruz = { de_jure_liege = e_aztec }
+				k_guerrero = { de_jure_liege = e_aztec }
+				k_puebla = { de_jure_liege = e_aztec }
+				k_hidalgo = { de_jure_liege = e_aztec }
+				k_mexico = { de_jure_liege = e_aztec }
+				k_morelos = { de_jure_liege = e_aztec }
+				k_tlaxcala = { de_jure_liege = e_aztec }
+				d_papaloapan_OAX = { de_jure_liege = k_mixteca }
+				d_oaxaca = { de_jure_liege = k_veracruz }
+			}
+		}
+	}
+	
+	form_cuzcatlan = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		
+		potential = {
+			form_kingdom_potential = yes
+			k_cuzcatlan = {
+				is_titular = yes
+				has_holder = no
+			}
+			culture = pipil
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+			custom_tooltip = {
+				text = all_relevant_titles_must_be_owned_or_owned_by_vassals_tt
+			}
+			completely_controls = d_salvador
+			prestige = 500
+		}
+		effect = {
+			k_cuzcatlan = { gain_title_effect = yes }
+			d_salvador = { de_jure_liege = k_cuzcatlan }
+		}
+	}
+	form_lenca = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		
+		potential = {
+			form_kingdom_potential = yes
+			k_lenca = {
+				is_titular = yes
+				has_holder = no
+			}
+			culture = lenca
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+			custom_tooltip = {
+				text = all_relevant_titles_must_be_owned_or_owned_by_vassals_tt
+			}
+			completely_controls = d_san_miguel
+			completely_controls = d_choluteca
+			completely_controls = d_tegucigalpa
+		}
+		effect = {
+			k_lenca = { gain_title_effect = yes }
+			d_san_miguel = { de_jure_liege = k_lenca }
+			d_choluteca = { de_jure_liege = k_lenca }
+			d_tegucigalpa = { de_jure_liege = k_lenca }
+		}
+	}
+	
+	form_hispaniola = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		
+		potential = {
+			form_kingdom_potential = yes
+			k_hispaniola = {
+				is_titular = yes
+				has_holder = no
+			}
+			OR = {		###Must be one of the following cultures
+				culture = haitian
+				culture = dominicano
+				}
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+				prestige = 750
+				wealth = 200
+				
+			custom_tooltip = {
+				text = all_relevant_titles_must_be_owned_or_owned_by_vassals_tt
+			}
+			completely_controls = d_haiti
+			completely_controls = d_artibonite
+			completely_controls = d_tortuga
+			completely_controls = d_dominica
+			completely_controls = d_el_cibao
+			completely_controls = d_enriquillo
+		}
+		effect = {
+			k_hispaniola = { gain_title_effect = yes }
+			d_haiti = { de_jure_liege = k_hispaniola }
+			d_artibonite = { de_jure_liege = k_hispaniola }
+			d_tortuga = { de_jure_liege = k_hispaniola }
+			d_dominica = { de_jure_liege = k_hispaniola }
+			d_el_cibao = { de_jure_liege = k_hispaniola }
+			d_enriquillo = { de_jure_liege = k_hispaniola }
+			k_haiti = {
+					destroy_landed_title = THIS
+				}
+			k_dominica = {
+					destroy_landed_title = THIS
+				}
+		}
+		ai_will_do = {
+				factor = 1
+			}
+	}
+	form_chumash = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		
+		potential = {
+			form_kingdom_potential = yes
+			k_chumash = {
+				is_titular = yes
+				has_holder = no
+			}
+			OR = {		###Must be one of the following cultures
+				culture = chumash
+				}
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+				prestige = 1000
+				wealth = 200
+				
+			custom_tooltip = {
+				text = all_relevant_titles_must_be_owned_or_owned_by_vassals_tt
+			}
+			completely_controls = d_equinox_isles
+			completely_controls = d_los_padres
+			completely_controls = d_los_angeles
 
+		}
+		effect = {
+			k_chumash = { gain_title_effect = yes }
+			d_equinox_isles = { de_jure_liege = k_chumash }
+			d_los_padres = { de_jure_liege = k_chumash }
+			d_los_angeles = { de_jure_liege = k_chumash }
+		}
+		ai_will_do = {
+				factor = 1
+			}
+	}
+	form_chinook = {
+		is_high_prio = yes
+		only_independent = yes
+		ai_check_interval = 24
+		
+		potential = {
+			form_kingdom_potential = yes
+			k_chinook = {
+				is_titular = yes
+				has_holder = no
+			}
+			OR = {		###Must be one of the following cultures
+				culture = chinook
+				}
+			prisoner = no
+			has_regent = no
+		}
+		allow = {
+				prestige = 1000
+				wealth = 200
+				
+
+			completely_controls = d_yamhill
+			completely_controls = d_clarke
+			completely_controls = d_columbia_river
+			completely_controls = d_portlandia
+
+		}
+		effect = {
+			k_chinook = { gain_title_effect = yes }
+			d_yamhill = { de_jure_liege = k_chinook }
+			d_clarke = { de_jure_liege = k_chinook }
+			d_columbia_river = { de_jure_liege = k_chinook }
+			d_portlandia = { de_jure_liege = k_chinook }
+		}
+		ai_will_do = {
+				factor = 1
+			}
+	}	
 	##HOFs
 	form_madonnite_hof = {
 		is_high_prio = yes
