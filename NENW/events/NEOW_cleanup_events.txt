@@ -3947,7 +3947,7 @@ character_event = {#ensures each newly formed Holy Order has the Monastic Electi
 		}
 	}
 }
-character_event = {#ensures each newly formed Holy Order has the Monastic Elective government
+character_event = {#ensures that Ghazwa rulers have Salafi Elective succession
 	id = cleanup.8
 	hide_window = yes
 	
@@ -4031,6 +4031,14 @@ character_event = {#ensures that Agrarian Communal rulers have Communal Elective
 	trigger = {
 		uses_communal_trigger = yes
 		government = communal_government
+		NAND = {
+			religion = santeria
+			OR = {
+				culture = cubano
+				culture = oriental
+				culture = minoan
+			}
+		}
 		any_demesne_title = {
 			NOT = {
 				has_law = succ_communal_elective

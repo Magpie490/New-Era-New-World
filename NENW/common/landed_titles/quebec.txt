@@ -19,6 +19,7 @@ e_quebec = {
 	mikmaq = "Gepeg"
 	yiddish_QC = "Kvebek"
 	arhavi = "Kvbek"
+	brettonnach = "Cuibèg"
 		
 	k_montreal = {
 		color={ 180 20 55 }
@@ -39,6 +40,7 @@ e_quebec = {
 	bucherons = "Montréal"
 	darijois = "Montréal"
 	mikmaq = "Mulian"
+	brettonnach = "Dùn Rìoghail"
 		
 		allow = {
 			is_republic = yes
@@ -63,6 +65,7 @@ e_quebec = {
 		brayonne = "Québec"
 		bucherons = "Québec"
 		darijois = "Québec"
+		brettonnach = "Cuibèg"
 		
 		allow = {
 			conditional_tooltip = {
@@ -88,6 +91,7 @@ e_quebec = {
 		kreyol = "Gran Montréal"
 		mikmaq = "Kji'Mulian" # I think this is right, it might be Kjimulian
 		yiddish_QC = "Groys-Montreal"
+		brettonnach = "Dùn Rìoghail Mòr"
 		
 		d_monteregie = {
 			color = { 200 30 0 }
@@ -478,8 +482,9 @@ e_quebec = {
 			color2= { 220 220 0 }
 
 			capital = 1199 # Cap Diamant / Quebec City
+			
 
-			c_cap_diamant = {
+			c_cap_diamant = { # Quebec
 				color = { 10 72 239 }
 				color2= { 220 220 0 }
 				holy_site = sedevacantist
@@ -487,9 +492,17 @@ e_quebec = {
 				holy_site = insular
 				holy_site = anishinaabe
 				holy_site = raelian
+				
+				quebecois = "Québec"
+				montrealais = "Québec"
+				ontarois = "Québec"
 
 				b_charlesbourg_QC = {}
-				b_quebec_QC = {}
+				b_quebec_QC = {
+				quebecois = "Ville de Québec"
+				montrealais = "Ville de Québec"
+				ontarois = "Ville de Québec"
+				}
 				b_sillery_QC = {}
 				b_ste_foy_QC = {}
 				b_les_rivieres_QC = {}
@@ -731,6 +744,8 @@ e_quebec = {
 			color2= { 225 225 20 }
 
 			capital = 1200 # Chaudiere
+			
+			brettonnach = "Apaláiseacha"
 			
 			c_chaudiere = {
 				color = { 240 220 240 }
